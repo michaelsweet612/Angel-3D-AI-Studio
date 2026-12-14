@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "MeshForge Studio",
+  "description": "Precision AI Image-to-3D Mathematical Reconstruction & Game Asset Workbench with Three.js PBR studio rendering, multi-engine export, editable SVG layers, and Google Drive sync.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
